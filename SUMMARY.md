@@ -81,7 +81,7 @@
 ## 7. Управление хроматографом
 
 * [Управление хроматографом](7.-upravlenie-khromatografom/upravlenie-khromatografom.md)
-* [Передача метода на ГХ](7.-upravlenie-khromatografom/peredacha-metoda-na-gkh.md)
+* [!!!Передача метода на ГХ](7.-upravlenie-khromatografom/peredacha-metoda-na-gkh.md)
 * [Видеосамописец](7.-upravlenie-khromatografom/videosamopisec.md)
 * [Состояние](7.-upravlenie-khromatografom/sostoyanie.md)
 * [Диагностика](7.-upravlenie-khromatografom/diagnostika.md)
@@ -118,15 +118,15 @@
 * [Вычитание](dopolnitelnaya-obrabotka-khromatogramm/vychitanie.md)
 * [Сложение](dopolnitelnaya-obrabotka-khromatogramm/slozhenie.md)
 * [Сравнение](dopolnitelnaya-obrabotka-khromatogramm/sravnenie.md)
-* [Усреднение](dopolnitelnaya-obrabotka-khromatogramm/usrednenie.md)
+* [!!!Усреднение](dopolnitelnaya-obrabotka-khromatogramm/usrednenie.md)
 * [Инвертирование](dopolnitelnaya-obrabotka-khromatogramm/invertirovanie.md)
-* [Фильтрация](dopolnitelnaya-obrabotka-khromatogramm/filtraciya.md)
+* [!!!Фильтрация](dopolnitelnaya-obrabotka-khromatogramm/filtraciya.md)
 
 ## 9. Метрологический контроль
 
 * [Оценка шума, дрейфа и предела](9.-metrologicheskii-kontrol/ocenka-shuma-dreifa-i-predela.md)
 * [Статистика](9.-metrologicheskii-kontrol/statistika.md)
-* [Поверка - ассистент](9.-metrologicheskii-kontrol/poverka-assistent.md)
+* [!!!Поверка - ассистент](9.-metrologicheskii-kontrol/poverka-assistent.md)
 
 ## Печать
 
