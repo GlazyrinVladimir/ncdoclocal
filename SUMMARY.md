@@ -81,7 +81,8 @@
 ## 7. Управление хроматографом
 
 * [Управление хроматографом](7.-upravlenie-khromatografom/upravlenie-khromatografom.md)
-* [!!!Передача метода на ГХ](7.-upravlenie-khromatografom/peredacha-metoda-na-gkh.md)
+* [!!!Передача метода на ГХ - вывод в рабочее состояние](7.-upravlenie-khromatografom/peredacha-metoda-na-gkh-vyvod-v-rabochee-sostoyanie.md)
+* [Запуск анализа - описание панели и передача на ГХ](7.-upravlenie-khromatografom/zapusk-analiza-opisanie-paneli-i-peredacha-na-gkh.md)
 * [Видеосамописец](7.-upravlenie-khromatografom/videosamopisec.md)
 * [Состояние](7.-upravlenie-khromatografom/sostoyanie.md)
 * [Диагностика](7.-upravlenie-khromatografom/diagnostika.md)
@@ -92,18 +93,16 @@
 
 ## Проведение анализа
 
-* [Запуск анализа](provedenie-analiza/zapusk-analiza.md)
-* [Запуск серии анализов](provedenie-analiza/zapusk-serii-analizov.md)
-* [Одиночный анализ](provedenie-analiza/odinochnyi-analiz.md)
-* [Серия анализов](provedenie-analiza/seriya-analizov.md)
-* [Конфигурация дозатора](provedenie-analiza/konfiguraciya-dozatora.md)
-* [Серия градуировки](provedenie-analiza/seriya-graduirovki.md)
-* [Запись хроматограммы](provedenie-analiza/zapis-khromatogrammy.md)
+* [Copy of Запуск анализа - Одиночный анализ](provedenie-analiza/copy-of-zapusk-analiza-odinochnyi-analiz.md)
+* [!!!Серия анализов](provedenie-analiza/seriya-analizov.md)
+* [!!!Конфигурация дозатора](provedenie-analiza/konfiguraciya-dozatora.md)
+* [!!!Серия градуировки](provedenie-analiza/seriya-graduirovki.md)
+* [!!!Запись хроматограммы](provedenie-analiza/zapis-khromatogrammy.md)
 
 ## 8. Работа с хроматограммой
 
 * [Окно обработки хроматограммы](8.-rabota-s-khromatogrammoi/okno-obrabotki-khromatogrammy.md)
-* [Настройки отображения](8.-rabota-s-khromatogrammoi/nastroiki-otobrazheniya.md)
+* [???Настройки отображения](8.-rabota-s-khromatogrammoi/nastroiki-otobrazheniya.md)
 * [Метод хроматограммы](8.-rabota-s-khromatogrammoi/metod-khromatogrammy.md)
 * [Обработка хроматограммы](8.-rabota-s-khromatogrammoi/obrabotka-khromatogrammy.md)
 * [Ручная обработка хроматограммы](8.-rabota-s-khromatogrammoi/ruchnaya-obrabotka-khromatogrammy.md)
